@@ -52,10 +52,3 @@ gcc -std=c11 -O2 -Wall -Wextra -Wpedantic lab5.c -o lab5
 - [division21.txt](report/listings/division21.txt) — промежуточные шаги деления для короткого пакета.
 
 ![Воспроизведённый вывод программы](report/images/console.png)
-
-Сборка LaTeX-отчёта:
-
-```bash
-cd report
-latexmk -xelatex 0_main.tex
-```
