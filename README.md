@@ -134,8 +134,6 @@ python rgr.py --batch
 python rgr_pl.py --no-show
 ```
 
-Общая независимая проверка C/C++ и Python (из корня репозитория, после установки зависимостей): `python scripts/verify.py`. MATLAB в этой проверке не запускается. Результат последней проверки: [verification.txt](verification.txt).
-
 ## Контакты
 
 Email: [tanisimov2006@gmail.com](mailto:tanisimov2006@gmail.com)
