@@ -1,0 +1,7 @@
+Входные данные: Timur Anisimov (L=112 бит, CRC=7 бит, Голд=31 бит, N=8, fs=1000.0 Гц)
+CRC-7: 1011010
+Синхропоследовательность Голда: 1001001011101111001010001000111
+Смещение задано=600, найдено=600, пик нормированной корреляции=0.8977
+Порог P (по синхропоследовательности)=0.4930
+Ошибок бит=0, CRC пройдена=Да, декодировано='Timur Anisimov'
+Графики (8): plots/01_ascii_bits.png, plots/02_frame_gold_data_crc.png, plots/03_tx_samples.png, plots/04_signal_buffer.png, plots/05_rx_noisy.png, plots/06_correlation.png, plots/07_spectra_tx_rx.png, plots/08_spectra_durations.png

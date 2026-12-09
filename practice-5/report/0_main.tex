@@ -1,0 +1,58 @@
+\documentclass[14pt,a4paper]{extarticle}
+\usepackage{fontspec,polyglossia}
+\setmainlanguage{russian}
+\IfFontExistsTF{Times New Roman}{\def\rptmain{Times New Roman}}{\def\rptmain{FreeSerif}}
+\IfFontExistsTF{Courier New}{\def\rptmono{Courier New}}{\def\rptmono{FreeMono}}
+\setmainfont{\rptmain}
+\setmonofont{\rptmono}
+\newfontfamily\cyrillicfont{\rptmain}
+\newfontfamily\cyrillicfonttt{\rptmono}
+\usepackage[left=30mm,right=15mm,top=20mm,bottom=20mm]{geometry}
+\usepackage{setspace,indentfirst,amsmath,amssymb,graphicx,float,booktabs,array,tabularx,xcolor,listings,fancyvrb,caption,titlesec,tocloft,enumitem}
+\usepackage[hidelinks]{hyperref}
+\onehalfspacing
+\setlength{\parindent}{1.25cm}
+\setlength{\parskip}{0pt}
+\emergencystretch=3em
+\titleformat{\section}[block]{\centering\bfseries\fontsize{17}{21}\selectfont}{\thesection}{0.5em}{}
+\titleformat{\subsection}{\bfseries\fontsize{15}{18}\selectfont}{\thesubsection}{0.7em}{}
+\renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
+\renewcommand{\cftsecfont}{\mdseries}
+\renewcommand{\cftsecpagefont}{\mdseries}
+\DeclareCaptionLabelSeparator{emdash}{ --- }
+\captionsetup{labelsep=emdash,font=small,justification=centering}
+\lstset{basicstyle=\ttfamily\fontsize{10}{12}\selectfont,breaklines=true,columns=fullflexible,keepspaces=true,showstringspaces=false,backgroundcolor=\color{gray!10},captionpos=t}
+\begin{document}
+\renewcommand{\figurename}{Рисунок}
+\renewcommand{\tablename}{Таблица}
+\renewcommand{\lstlistingname}{Листинг}
+\thispagestyle{empty}
+{\singlespacing\centering
+МИНИСТЕРСТВО ЦИФРОВОГО РАЗВИТИЯ, СВЯЗИ И МАССОВЫХ КОММУНИКАЦИЙ РОССИЙСКОЙ ФЕДЕРАЦИИ\\[1em]
+Федеральное государственное бюджетное образовательное учреждение высшего образования\\
+«Сибирский государственный университет телекоммуникаций и информатики»\\[1em]
+Кафедра телекоммуникационных систем и вычислительных средств (ТС и ВС)\par
+\vspace{5cm}
+ОТЧЁТ\\
+по практической работе №5\\
+по дисциплине «Основы систем мобильной связи»\\[1em]
+по теме:\\
+ЦИКЛИЧЕСКИЙ ИЗБЫТОЧНЫЙ КОД. CRC\par
+\vfill
+\raggedright Студент:\\
+\textit{Группа № ИКС-431}\hfill\textit{Т. Ю. Анисимов}\\[1em]
+Преподаватель:\\
+\textit{Заведующий кафедрой ТС и ВС}\hfill\textit{В. Г. Дроздова}\par
+\vspace{1.5cm}\centering Новосибирск 2026 г.\par}
+\clearpage
+\renewcommand{\contentsname}{СОДЕРЖАНИЕ}
+\tableofcontents
+\input{sections/1_goal}
+\input{sections/2_theory}
+\input{sections/3_data}
+\input{sections/4_progress}
+\input{sections/5_questions}
+\input{sections/6_conclusion}
+\input{sections/7_sources}
+\input{sections/8_repo}
+\end{document}
